@@ -1,0 +1,15 @@
+{
+  "name": "ponytail-caveman",
+  "version": "1.0.0",
+  "description": "Fusion of Ponytail (lazy senior dev mode) and Caveman (terse prose mode).",
+  "main": "bin/install.js",
+  "bin": {
+    "ponytail-caveman": "bin/install.js"
+  },
+  "repository": {
+    "type": "git",
+    "url": "https://github.com/ProxyAyush/Ponytail-Caveman.git"
+  },
+  "author": "",
+  "license": "MIT"
+}

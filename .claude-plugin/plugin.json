@@ -1,0 +1,26 @@
+{
+  "name": "ponytail-caveman",
+  "version": "1.0.0",
+  "description": "Unified fusion of Ponytail and Caveman.",
+  "hooks": {
+    "SessionStart": [
+      {
+        "matcher": "startup|resume",
+        "hooks": [{
+          "type": "command",
+          "command": "node \"${CLAUDE_PLUGIN_ROOT}/hooks/activate.js\"",
+          "statusMessage": "Loading Ponytail-Caveman synergy..."
+        }]
+      }
+    ],
+    "UserPromptSubmit": [
+      {
+        "hooks": [{
+          "type": "command",
+          "command": "node \"${CLAUDE_PLUGIN_ROOT}/hooks/tracker.js\"",
+          "statusMessage": "Tracking Ponytail-Caveman modes..."
+        }]
+      }
+    ]
+  }
+}
